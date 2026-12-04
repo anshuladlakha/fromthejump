@@ -1,184 +1,409 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>From The Jump - Artist Management</title>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
-      integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <link rel="icon" type="image/x-icon" href="assets/fevicon-d2245881.ico">
-    <style>
-      @font-face {
-        font-family: brownSugar;
-        src: url(assets/brownSugar-26ace6c7.woff2);
-      }
-      @font-face {
-        font-family: Montserrat;
-        src: url(assets/Montserrat-8b68725a.woff2);
-      }
-      .main-bg {
-        background: url(bg1.png);
-      }
-    </style>
-    <script type="module" crossorigin src="assets/index-347a50ee.js"></script>
-    <link rel="stylesheet" href="assets/index-91c15359.css">
-  </head>
-  <body class="main-bg bg-fixed font-['Montserrat'] flex items-center justify-center min-h-[calc(100vh-4rem)] my-0">
-    <div id="fogbg" class="max-w-7xl w-full px-4 overflow-hidden">
-      
-      <div class="flex justify-center items-center mb-6 md:mt-8 md:mb-12">
-      <img src="assets/bt-f81e3503.png" style="width: 13rem; height: 12rem;">
-      </div>
-      <!--
-      <div class="flex justify-center items-center mb-2 md:mt-10 md:mb-12">
-        <img src="./public/logos/btlong1.png" style="width: 38rem; height: 8rem;">
-        </div>
-      -->
-      <!--
-      <h1 class="main-heading text-5xl lg:text-[3.5rem] font-normal text-center mb-4 font-['brownSugar']">From the Jump</h1>
-        -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From The Jump | Artist Management &amp; Development</title>
+<meta name="description" content="From The Jump is an artist management and development company building careers and communities from day one: marketing, brand partnerships, sync and live.">
+<meta property="og:title" content="From The Jump | Artist Management &amp; Development">
+<meta property="og:description" content="Creating communities that scale themselves. Artist management and development for India's next wave of independent talent.">
+<link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200;300;400;500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, editorial, gallery-quiet; the music carries the colour
+   IDEA: a rolodex of record sleeves: covers fanned around one tilted axis, spun by hand
+   PICTURE: 11 release covers in a diagonal 3D fan (TITARVL); Quadro-style tilted photo arcs for roster and contact
+   COLOUR+TYPE: near-black ground, bone-white ink, one soft peach accent; Inter Tight + Plex Mono micro-type + Instrument Serif for the releases label; Inter in the glass player
+   LAYOUT: hero = top bar / fan + label / headline left, player right; roster | stats, names below; services; about; contact arc; footer */
+:root{color-scheme:dark;--bg:#0b0b0c;--bg2:#141415;--ink:#f1eee8;--mute:#8d8a85;--line:#2a2928;--acc:#f3c1ac;--peach:#f3c1ac;--lav:#cbbcf6;--sky:#a9d3e6;--mint:#bfe3c8;
+--sans:"Inter Tight","Helvetica Neue",Arial,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;--serif:"Instrument Serif",Georgia,serif;
+--ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:40px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.micro{font:500 12px/1.45 var(--mono);text-transform:uppercase;letter-spacing:.03em;color:var(--mute)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px)}
+.sec{padding:clamp(72px,10vw,140px) 0;border-top:1px solid var(--line)}
+.sec-title{font:500 clamp(30px,3.6vw,46px)/1.02 var(--sans);letter-spacing:-.035em;margin:0 0 clamp(32px,4vw,56px);text-wrap:balance}
+.ph{display:grid;place-items:end start;padding:9%;font:500 clamp(12px,1.2vw,16px)/1.15 var(--sans);color:#fff;text-align:left;width:100%;height:100%}
+.sec-title.caps{font-weight:300;text-transform:uppercase;letter-spacing:-.02em}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
 
-      <div class="flex flex-wrap justify-center gap-5 mb-16">
-        <!-- Person Cards -->
-    
-        <div
-        class="w-1/2 sm:w-1/3 lg:w-1/7 rounded-lg text-center"
-      >
-        <div class="rounded-full w-[8rem] h-[8rem] mx-auto mb-5 overflow-hidden">
-          <img loading='eager'
-            src="assets/siege-02a6b548.jpg"
-            alt="Person 1"
-            class="object-cover w-full h-full"
-          />
-        </div>
-        <h2 class="text-sm lg:font-semibold uppercase my-3 lg:my-4">The Siege</h2>
-         <div class="flex justify-center gap-2">
-          <a target="_blank" href="https://open.spotify.com/artist/5HrGNVmY12srDtUFxDd49Z?si=1p5htuz6SfyDS--cW82T6Q" class="text-black mr-[5px]"
-            ><i class="fab text-[1.25rem]  fa-spotify"></i
-          ></a>
-          <a target="_blank" href="https://www.instagram.com/reallifesiege/" class="text-black mr-[5px]"
-            ><i class="fab text-[1.25rem]  fa-instagram"></i
-          ></a>
-          <a target="_blank" href="https://www.youtube.com/channel/UCfR14OQhGBze74V-k1N67iw" class="text-black mr-[5px]"
-            ><i class="fab text-[1.25rem]  fa-youtube"></i
-          ></a>
-        </div>
-      </div>
-         <div
-          class="w-1/2 sm:w-1/3 lg:w-1/7 rounded-lg text-center"
-        >
-          <div class="rounded-full w-[8rem] h-[8rem] mx-auto mb-5 overflow-hidden">
-            <img loading='lazy'
-              src="assets/shy.jpg"
-              alt="Person 1"
-              class="object-cover w-full h-full"
-            />
-          </div>
-          <h2 class="text-sm lg:font-semibold uppercase my-3 lg:my-4">Shy Wry</h2>
-          <div class="flex justify-center gap-2">
-            <a target="_blank" href="https://open.spotify.com/artist/2KKNhqdk4EWmmmKUUPkfYH?si=kmxapGeASYOY-saWUHsaZA" class="text-black mr-[5px]"
-              ><i class="fab text-[1.25rem]  fa-spotify"></i
-            ></a>
-            <a target="_blank" href="https://www.instagram.com/shy.wry" class="text-black mr-[5px]"
-              ><i class="fab text-[1.25rem]  fa-instagram"></i
-            ></a>
-            <a target="_blank" href="https://www.youtube.com/@shywry" class="text-black mr-[5px]"
-              ><i class="fab text-[1.25rem]  fa-youtube"></i
-            ></a>
-          </div>
-        </div>
- 
-    
-        <!-- Repeat the above card structure for each person -->
-      </div>
-      <i class="fa fa-angle-double-down fa-bounce flex justify-center items-center mb-3 md:my-8" aria-hidden="true"></i>
-      <h1 class="text-center text-3xl lg:font-semibold uppercase mt-10 mb-7 lg:mt-20 lg:mb-7">Releases</h2>
-        <div class="mx-auto border w-10 mb-12"></div>
-        <!-- change lg:mb to "12" after adding 3 artists -->
-        <div class="flex flex-wrap justify-center gap-4 md:gap-6">
-          <!-- song cards-->
-         
-         <div
-            class="w-[100%] mb-8 lg:w-1/4 xl:w-[22%] rounded-lg text-center shadow-[0_35px_60px_-15px_rgba(0,0,0,0.3)]"
-          >
-            <div>
-              <iframe scrolling="no" style="border-radius:12px" src="https://open.spotify.com/embed/track/08PHYM5cB7FytGe9W6uAsv" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-            </div>
-          </div>
-          <div
-            class="w-[100%] mb-8 lg:w-1/4 xl:w-[22%] rounded-lg text-center shadow-[0_35px_60px_-15px_rgba(0,0,0,0.3)]"
-          >
-            <div>
-              <iframe scrolling="no" style="border-radius:12px" src="https://open.spotify.com/embed/track/16zs4XpIdEXT9niinXEZjC?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-            </div>
-          </div>
-          <div
-            class="w-[100%] mb-8 lg:w-1/4 xl:w-[22%] rounded-lg text-center shadow-[0_35px_60px_-15px_rgba(0,0,0,0.3)]"
-          >
-            <div>
-              <iframe scrolling="no" style="border-radius:12px" src="https://open.spotify.com/embed/track/5Z2GQ0eBKoatNYqbGayihP?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-            </div>
-          </div>
-        </div>
-      <h1 class="text-center text-3xl lg:font-semibold uppercase mt-10 mb-7 lg:mt-20 lg:mb-7">Services</h2>
-      <div class="mx-auto border w-10 mb-6"></div>
-      <!-- change lg:mb to "12" after adding 3 artists -->
-      <p class="text-sm font-medium text-center mb-12 lg:mb-12"> Providing bespoke strategies that revolve around the artist's personal vision and goals.</p> 
-      <div class="flex flex-wrap justify-center gap-4 md:gap-6" style="color: white;">
-        <!-- service cards-->
-        <div
-          class="w-[100%] mb-8 lg:w-1/3 xl:w-[25%] rounded-lg text-center p-5 shadow-[0_35px_60px_-15px_rgba(0,0,0,0.3)] bg-[conic-gradient(at_left,_var(--tw-gradient-stops))] from-rose-500 to-indigo-700"
-        >
-          <div class="pt-3">
-            <i class="fa-solid fa-street-view" style="--fa-animation-duration: 1s; color: white;"></i>
-          </div>
-          <h2 class="text-sm lg:font-semibold uppercase my-3 lg:my-3">360° Talent Management</h2>
-        </div>
-        <div
-          class="w-[100%] mb-8 lg:w-1/3 xl:w-[25%] rounded-lg text-center p-5 shadow-[0_35px_60px_-15px_rgba(0,0,0,0.3)] bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-amber-700 via-violet-600 to-sky-900"
-        >
-          <div class="pt-3">
-            <i class="fa-solid fa-square-poll-vertical " style="--fa-animation-duration: 1s; color: white;"></i>
-          </div>
-          <h2 class="text-sm lg:font-semibold uppercase my-3 lg:my-3">Marketing & Branding</h2>
-        </div>
-        <div
-          class="w-[100%] mb-8 lg:w-1/3 xl:w-[25%] rounded-lg text-center p-5 shadow-[0_35px_60px_-15px_rgba(0,0,0,0.3)] bg-[radial-gradient(ellipse_at_bottom_right,_var(--tw-gradient-stops))] from-gray-400 via-fuchsia-600 to-orange-600"
-        >
-          <div class="pt-3">
-            <i class="fa-solid fa-microphone " style="--fa-animation-duration: 1s; color: white;"></i>
-          </div>
-          <h2 class="text-sm lg:font-semibold uppercase my-3 lg:my-3">Bookings & Touring</h2>
-        </div>
-      </div>
-      <h1 class="text-center text-3xl lg:font-semibold uppercase mt-10 mb-7 lg:mt-20 lg:mb-7">About</h2>
-      <div class="mx-auto border w-10 mb-6"></div>
-      <div class="flex justify-center mt-[5px] mb-8 gap-5">
-        <p class="text-black text-center text-xs font-['Montserrat']">'From The Jump' was founded by Anshul Adlakha, an Artist Manager with years of experience in music and a professional background in Marketing. We partner with artists to grow their fanbases organically through authentic marketing and dedicated A&R support that helps them shape their signature sound.</a>
-        </p>
-      </div>  
-      <div class="flex justify-center mt-[5px] mb-8 gap-5">
-      <p class="text-black text-center lg:font-semibold md:text-sm font-['Montserrat']">
-        <a target="_blank" href="mailto:anshul@fromthejump.in" class="text-black text-sm">For business queries - anshul@fromthejump.in</a>
-      </p>
-    </div>  
-      <div class="flex justify-center mt-[5px] mb-8 gap-5">
-          <a target="_blank" href="mailto:anshul@fromthejump.in" class="text-black"> <i class="fa-solid fa-envelope"></i> </a>
-          <a target="_blank" href="https://www.instagram.com/fromthejump.in" class="text-black"> <i class="fa-brands fa-instagram"></i> </a>
-          <a target="_blank" href="https://www.linkedin.com/company/fromthejump" class="text-black"> <i class="fa-brands fa-linkedin"></i> </a>
-          <a target="_blank" href="https://www.facebook.com/fromthejump.in" class="text-black"> <i class="fa-brands fa-facebook"></i></a>
-      </div>
-      <div class="flex justify-center mt-[10px] mb-2 gap-5">
-      <p class="text-black font-light text-xs font-['Montserrat']">
-        © 2023 From The Jump. All Rights Reserved.
-      </p>
+<!-- ============ HERO + RELEASES ============ -->
+<style>
+.hero{position:relative;height:100svh;min-height:720px;display:flex;flex-direction:column;overflow:hidden;isolation:isolate;
+  background:radial-gradient(ellipse 50% 42% at 50% 42%,#1b1a19 0%,var(--bg) 72%)}
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:20px max(3vw,20px);position:relative;z-index:5}
+.logo img{height:34px;width:auto;display:block}
+.nav{display:flex;gap:24px;flex-wrap:wrap;justify-content:center}
+.nav a{text-decoration:none;color:var(--ink);font:500 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.03em;opacity:.8;padding:6px 0}
+.nav a:hover{opacity:1;color:var(--acc)}
+.clock{text-align:right}.clock b{color:var(--ink);font-weight:500}
+.stage{flex:1;position:relative;perspective:1700px;perspective-origin:50% 40%;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.stage.drag{cursor:grabbing}
+.fan{position:absolute;left:50%;top:40%;width:0;height:0;transform-style:preserve-3d}
+.spot{position:absolute;left:50%;top:40%;width:calc(var(--s) * 3);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;opacity:0;
+  background:radial-gradient(circle,rgba(255,240,230,.30) 0%,rgba(243,193,172,.16) 30%,rgba(203,188,246,.07) 52%,transparent 70%)}
+.beam{position:absolute;left:50%;top:-10%;width:calc(var(--s) * 2.2);height:62%;transform:translateX(-50%);pointer-events:none;opacity:0;
+  background:radial-gradient(ellipse 50% 100% at 50% 0%,rgba(255,240,230,.10),rgba(255,240,230,.04) 55%,transparent 80%);filter:blur(10px)}
+.feat{position:absolute;left:50%;top:40%;z-index:3;width:calc(var(--s) * 1.12);aspect-ratio:1;border-radius:8px;overflow:hidden;background:#222;opacity:0;pointer-events:none;
+  transform:translate(-50%,-50%) scale(.6);transition:opacity .45s,transform .7s cubic-bezier(.2,.8,.2,1);
+  box-shadow:0 0 0 1px rgba(255,255,255,.14),0 40px 80px -20px rgba(0,0,0,.95),0 0 90px rgba(255,236,224,.2)}
+.feat.show{opacity:1;transform:translate(-50%,-50%) scale(1);pointer-events:auto}
+.feat img,.feat .ph{width:100%;height:100%;object-fit:cover;display:block}
+.card{position:absolute;left:0;top:calc(var(--s) / -2);width:var(--s);height:var(--s);transform-origin:0 50%;transform-style:preserve-3d;padding:0;border:0;background:none;cursor:pointer}
+.face{position:absolute;inset:0;border-radius:6px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#222;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.shade{position:absolute;inset:0;background:#0b0b0c;pointer-events:none;opacity:0}
+.face.b{transform:rotateY(180deg)}
+.face.b>*{filter:brightness(.38) saturate(.7);transform:scaleX(-1)}
+.face img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+.card.on .face.f{box-shadow:inset 0 0 0 1px rgba(255,255,255,.35),0 0 60px rgba(255,236,224,.25)}
+.tag{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:26px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.85));
+  font:500 11px/1.35 var(--mono);text-transform:uppercase;color:#fff;text-align:left;opacity:0;transition:opacity .25s}
+.card:hover .tag,.card:focus-visible .tag{opacity:1}
+.card:hover .ph{color:transparent}
+.rlabel{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);text-align:center;width:max-content;max-width:90vw;pointer-events:none}
+.rlabel h2{margin:0;font:400 clamp(30px,3.2vw,46px)/1 var(--serif);letter-spacing:-.01em}
+.rlabel h2 i{color:var(--acc)}
+.rlabel .micro{display:block;margin-top:10px}
+.bottom{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;gap:24px;padding:22px max(3vw,20px) 24px;position:relative;z-index:5}
+.hl{display:flex;flex-direction:column;justify-content:flex-end}
+.hl h1{margin:0;font:300 clamp(32px,3.5vw,54px)/1 var(--sans);letter-spacing:-.025em;text-transform:uppercase;text-wrap:balance;max-width:18ch}
+.hl p{margin:14px 0 0;max-width:36ch;color:#bdb9b2;font-size:clamp(15px,1.15vw,17px);line-height:1.45}
+/* glass player */
+.np{justify-self:end;width:min(380px,100%);position:relative;border-radius:22px;padding:14px;overflow:hidden;isolation:isolate;font-family:var(--ui);
+  display:flex;flex-direction:column;justify-content:center;gap:12px;
+  background:linear-gradient(135deg,rgba(243,193,172,.41),rgba(203,188,246,.36) 52%,rgba(169,211,230,.36)),rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);
+  -webkit-backdrop-filter:blur(36px) saturate(150%);backdrop-filter:blur(36px) saturate(150%);
+  text-shadow:0 1px 8px rgba(0,0,0,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 24px 60px -24px rgba(0,0,0,.8)}
+.np-bg{position:absolute;inset:-40%;z-index:-1;opacity:0;transition:opacity .8s}
+.np-bg img,.np-bg .ph{width:100%;height:100%;object-fit:cover;filter:blur(44px) saturate(1.1) brightness(1.6);color:transparent}
+.np.live .np-bg{opacity:.27}
+.np-k{font:600 11px/1 var(--ui);letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:5px}
+.np-row{display:grid;grid-template-columns:56px 1fr 44px;gap:14px;align-items:center}
+.disc{width:56px;height:56px;border-radius:12px;overflow:hidden;background:rgba(255,255,255,.18);box-shadow:0 8px 20px -8px rgba(0,0,0,.6)}
+.disc img,.disc .ph{width:100%;height:100%;object-fit:cover;display:block;color:transparent;padding:0}
+.np-t{display:block;font:600 17px/1.25 var(--ui);letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-decoration:none;color:#fff}
+a.np-t[href]:hover{text-decoration:underline}
+.np-a{font:400 14px/1.3 var(--ui);color:rgba(255,255,255,.78);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.np-m{margin-top:3px;font:500 12px/1.3 var(--ui);color:rgba(255,255,255,.6);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.np-m:empty{display:none}
+.pp{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.95);color:#111;cursor:pointer;display:grid;place-items:center;transition:transform .15s}
+.pp:active{transform:scale(.92)}
+.np-row .pp{background:rgba(255,255,255,.2);color:rgba(255,255,255,.55);cursor:default}
+.pp svg{width:16px;height:16px}
+.bars{display:inline-flex;gap:2px;align-items:flex-end;height:9px;margin-left:6px;opacity:0}
+.bars i{width:2px;background:#fff;height:30%;animation:eq 1s ease-in-out infinite;animation-play-state:paused}
+.bars i:nth-child(2){animation-delay:-.3s}.bars i:nth-child(3){animation-delay:-.6s}
+.np.playing .bars{opacity:1}.np.playing .bars i{animation-play-state:running}
+@keyframes eq{0%,100%{height:30%}50%{height:100%}}
+.np-head{display:none;align-items:center;justify-content:space-between;gap:10px}
+.np-head .np-k{margin:0}
+.np-head .np-m{margin:0}
+.np-embed{flex:none;border-radius:12px;overflow:hidden;height:80px;background:rgba(0,0,0,.15);display:none}
+.np.live .np-row{display:none}
+.np.live .np-head{display:flex}
+.np.live .np-embed{display:block}
+.np-note{font:400 13px var(--ui);color:rgba(255,255,255,.6);padding:10px 12px}
+@media(max-width:700px){
+  .top{grid-template-columns:1fr auto}.nav{display:none}
+  .hero{height:auto;min-height:0}
+  .stage{flex:none;height:min(110vw,520px);perspective:1100px}
+  .links{gap:4px 12px}
+  .fan{top:42%}
+  .bottom{grid-template-columns:1fr;gap:28px;padding-bottom:40px}
+  .np{justify-self:stretch;width:auto;min-height:136px}
+}
+</style>
+<header class="hero" id="top">
+  <div class="ink dim" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="top">
+    <a class="logo" href="#top" aria-label="From The Jump home"><img src="assets/logo-icon.png" alt="From The Jump"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#releases">Releases</a><a href="#roster">Roster</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="clock micro"><b id="clk">--:--:--</b> IST</div>
+  </div>
+
+  <div class="stage" id="releases" aria-label="Releases we've worked on">
+    <div class="beam" id="beam" aria-hidden="true"></div><div class="spot" id="spot" aria-hidden="true"></div>
+    <div class="fan" id="fan"></div>
+    <div class="feat" id="feat" aria-hidden="true"></div>
+    <div class="rlabel"><h2>Releases we've <i>worked on</i></h2><span class="micro">Drag to spin · Click to play</span></div>
+  </div>
+
+  <div class="bottom">
+    <div class="hl">
+      <h1>Creating communities that scale themselves.</h1>
+      <p>Artist management and development for India's next wave of independent talent.</p>
     </div>
+    <aside class="np" id="np" aria-live="polite">
+      <div class="np-bg" id="npBg"></div>
+      <div class="np-row">
+        <div class="disc" id="npDisc"></div>
+        <div><div class="np-k">Now playing</div><div class="np-t">Pick a release</div><div class="np-a">Tap any cover to listen</div></div>
+        <span class="pp" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 2l10 6-10 6z" fill="currentColor"/></svg></span>
+      </div>
+      <div class="np-head"><div class="np-k">Now playing<span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></div><div class="np-m" id="npM"></div></div>
+      <div class="np-embed"><div id="embed"></div></div>
+    </aside>
+  </div>
+</header>
+
+<!-- ============ ROSTER + STATS + NAMES ============ -->
+<style>
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center}
+.pcards{display:flex;justify-content:center;gap:clamp(16px,2.4vw,32px);perspective:1100px;padding:8px 0 4px}
+.pcard{flex:0 1 250px;text-align:center;text-decoration:none}
+.pimg{aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:#222;box-shadow:0 30px 60px -24px rgba(0,0,0,.9);
+  transform:rotateY(var(--ry)) rotate(var(--rz)) translateY(var(--ty));transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.pimg img{width:100%;height:100%;object-fit:cover;display:block}
+.pcard:nth-child(1){--ry:16deg;--rz:-4deg;--ty:18px}
+.pcard:nth-child(2){--ry:-16deg;--rz:4deg;--ty:18px}
+.pcard:hover .pimg{--ry:0deg;--rz:0deg;--ty:0px}
+.pcard:nth-child(1) h3{color:var(--peach)}.pcard:nth-child(2) h3{color:var(--lav)}
+.pcard h3{margin:40px 0 0;font:600 clamp(24px,2.6vw,34px)/1 var(--sans);letter-spacing:-.04em;text-transform:uppercase}
+.links{display:flex;gap:16px;margin-top:10px;flex-wrap:wrap;justify-content:center}
+.links a{font:500 12px/1.4 var(--mono);text-transform:uppercase;color:var(--mute);text-decoration:none;padding:4px 0}
+.links a:hover{color:var(--acc)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.stat{padding:clamp(20px,2.6vw,34px);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat b{display:inline-block;padding-right:.08em;font:500 clamp(36px,4vw,64px)/1.05 var(--sans);letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.stat b{background:linear-gradient(120deg,var(--peach),var(--lav) 55%,var(--sky));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat:nth-child(2) b{background-image:linear-gradient(120deg,var(--lav),var(--sky))}.stat:nth-child(3) b{background-image:linear-gradient(120deg,var(--sky),var(--mint))}.stat:nth-child(4) b{background-image:linear-gradient(120deg,var(--mint),var(--peach))}
+.stat b em{font-style:normal}
+.stat span{display:block;margin-top:12px}
+.names{margin:clamp(64px,8vw,110px) auto 0;max-width:900px;text-align:center}
+.names>.micro{margin-bottom:26px}
+.ngroup{padding:20px 0;border-top:1px solid var(--line)}
+.ngroup:last-child{border-bottom:1px solid var(--line)}
+.ngroup .micro{display:block;margin-bottom:12px}
+.ngroup ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 34px}
+.lg{height:30px;width:auto;max-width:150px;object-fit:contain;display:block;filter:brightness(0) invert(1);opacity:.85}
+.ngroup ul{align-items:center}
+.ngroup li{font:500 clamp(18px,1.8vw,24px)/1.35 var(--sans);letter-spacing:-.02em;color:#d8d4cd;white-space:nowrap}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="roster">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <h2 class="sec-title caps">Current roster</h2>
+        <div class="pcards">
+          <div class="pcard"><div class="pimg"><img src="assets/the-siege.jpg" alt="The Siege" loading="lazy"></div><h3>The Siege</h3>
+            <div class="links"><a href="https://open.spotify.com/artist/5HrGNVmY12srDtUFxDd49Z" target="_blank" rel="noopener">Spotify</a><a href="https://www.instagram.com/reallifesiege/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/channel/UCfR14OQhGBze74V-k1N67iw" target="_blank" rel="noopener">YouTube</a></div></div>
+          <div class="pcard"><div class="pimg"><img src="assets/shy-wry.jpg" alt="Shy Wry" loading="lazy"></div><h3>Shy Wry</h3>
+            <div class="links"><a href="https://open.spotify.com/artist/2KKNhqdk4EWmmmKUUPkfYH" target="_blank" rel="noopener">Spotify</a><a href="https://www.instagram.com/shy.wry" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@shywry" target="_blank" rel="noopener">YouTube</a></div></div>
+        </div>
+      </div>
+      <div class="stats" id="stats">
+        <div class="stat"><b data-n="100">100<em>M+</em></b><span class="micro">Streams</span></div>
+        <div class="stat"><b data-n="10">10<em>+</em></b><span class="micro">Artists managed</span></div>
+        <div class="stat"><b data-n="4">4</b><span class="micro">Major-label deals</span></div>
+        <div class="stat"><b data-n="7">7</b><span class="micro">Music videos produced</span></div>
+      </div>
     </div>
-    
-  </body>
+    <div class="names">
+      <div class="micro">Our artists have worked with</div>
+      <div class="ngroup"><span class="micro">Labels &amp; sync</span><ul><li><img class="lg" src="logos/brands/sony-music-india.svg" alt="Sony Music India" onerror="this.replaceWith(document.createTextNode(this.alt))"></li><li><img class="lg" src="logos/brands/universal-music-india.svg" alt="Universal Music India" onerror="this.replaceWith(document.createTextNode(this.alt))"></li><li><img class="lg" src="logos/brands/netflix.svg" alt="Netflix" onerror="this.replaceWith(document.createTextNode(this.alt))"></li><li><img class="lg" src="logos/brands/apple.svg" alt="Apple" onerror="this.replaceWith(document.createTextNode(this.alt))"></li></ul></div>
+      <div class="ngroup"><span class="micro">Brands</span><ul><li><img class="lg" src="logos/brands/jbl.svg" alt="JBL" onerror="this.replaceWith(document.createTextNode(this.alt))"></li><li><img class="lg" src="logos/brands/swiggy.svg" alt="Swiggy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li><li><img class="lg" src="logos/brands/cmf.svg" alt="CMF" onerror="this.replaceWith(document.createTextNode(this.alt))"></li><li><img class="lg" src="logos/brands/knorr.svg" alt="Knorr" onerror="this.replaceWith(document.createTextNode(this.alt))"></li><li><img class="lg" src="logos/brands/chaayos.svg" alt="Chaayos" onerror="this.replaceWith(document.createTextNode(this.alt))"></li><li><img class="lg" src="logos/brands/tvs.svg" alt="TVS" onerror="this.replaceWith(document.createTextNode(this.alt))"></li><li><img class="lg" src="logos/brands/thums-up.svg" alt="Thums Up" onerror="this.replaceWith(document.createTextNode(this.alt))"></li></ul></div>
+      <div class="ngroup"><span class="micro">Stages</span><ul><li><img class="lg" src="logos/brands/nh7-weekender.svg" alt="NH7 Weekender" onerror="this.replaceWith(document.createTextNode(this.alt))"></li><li><img class="lg" src="logos/brands/spotify-rap91.svg" alt="Spotify Rap91" onerror="this.replaceWith(document.createTextNode(this.alt))"></li><li><img class="lg" src="logos/brands/gully-fest.svg" alt="Gully Fest" onerror="this.replaceWith(document.createTextNode(this.alt))"></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<style>
+.svc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(16px,4vw,64px);padding:28px 0;border-top:1px solid var(--line)}
+.svc:last-child{border-bottom:1px solid var(--line)}
+.svc h3{margin:0;font:500 clamp(21px,2.3vw,30px)/1.12 var(--sans);letter-spacing:-.025em;transition:color .2s}
+.svc p{margin:0;color:#bdb9b2;max-width:60ch}
+.svc:nth-child(3n+2) h3{color:var(--peach)}.svc:nth-child(3n+3) h3{color:var(--lav)}.svc:nth-child(3n+4) h3{color:var(--sky)}
+.svc:hover h3{color:#fff}
+.svc p b{font-weight:500;color:var(--ink)}
+@media(max-width:700px){.svc{grid-template-columns:1fr;gap:10px}}
+</style>
+<section class="sec" id="services">
+  <div class="wrap">
+    <h2 class="sec-title caps">What we do</h2>
+    <div class="svc"><h3>360° Artist Management</h3><p>Career strategy, release planning, label negotiations and day-to-day management. We've secured major-label deals with Sony Music India and Universal Music India for <b>four of our artists</b>.</p></div>
+    <div class="svc"><h3>Marketing &amp; Releases</h3><p>Release campaigns, content strategy and fanbase growth that's organic, consistent and built to last. Songs we've worked on have crossed <b>100 million streams</b>.</p></div>
+    <div class="svc"><h3>Brand Partnerships</h3><p>We connect artists with brands that fit who they are. Past partners include JBL, Swiggy, CMF, Knorr, Chaayos, TVS and Thums Up.</p></div>
+    <div class="svc"><h3>Sync &amp; Licensing</h3><p>Getting our artists' music placed in film, TV and advertising, including placements with <b>Netflix and Apple</b>.</p></div>
+    <div class="svc"><h3>Live &amp; Touring</h3><p>Festival bookings, show management and touring. Our artists have played NH7 Weekender, Spotify Rap91 and Gully Fest, and we've run an independent three-city tour.</p></div>
+    <div class="svc"><h3>Music Videos &amp; Content</h3><p>Concept to release: budgeting, production, shooting and rollout. <b>Seven music videos</b> delivered so far.</p></div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<style>
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:start}
+.me{margin:0;width:min(340px,100%)}
+.me img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;
+  box-shadow:0 0 0 1px rgba(255,255,255,.10),0 -28px 80px -10px rgba(203,188,246,.4),0 -8px 44px rgba(243,193,172,.18)}
+.me figcaption{margin-top:16px;text-align:center}
+.about p{margin:0 0 22px;font-size:clamp(19px,1.7vw,25px);line-height:1.45;letter-spacing:-.015em;max-width:50ch;text-wrap:pretty;color:#bdb9b2}
+.about p.lead{color:var(--ink)}
+.c-p{color:var(--peach)}.c-l{color:var(--lav)}.c-s{color:var(--sky)}.c-m{color:var(--mint)}
+@media(max-width:760px){.about{grid-template-columns:1fr}.me{margin:0 auto}}
+</style>
+<section class="sec" id="about">
+  <div class="wrap about">
+    <div>
+      <h2 class="sec-title caps">About</h2>
+      <figure class="me"><div class="fr"><img src="assets/anshul.jpg" alt="Anshul Adlakha" loading="lazy"></div><figcaption class="micro">Anshul Adlakha · Founder</figcaption></figure>
+    </div>
+    <div style="padding-top:clamp(0px,6vw,90px)">
+      <p class="lead">From The Jump was founded by <span class="c-l">Anshul Adlakha</span>, an artist manager with <span class="c-p">7+ years in the music industry</span> and a background in <span class="c-s">marketing</span>.</p>
+      <p>We grow artists' fanbases <span class="c-m">organically</span> through honest, authentic marketing, and we back that with hands-on <span class="c-s">A&amp;R</span> that helps each artist find and sharpen their signature sound. The goal is a <span class="c-p">real community</span> that keeps growing long after a single release.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT (ink gradient) ============ -->
+<style>
+.cta{position:relative;min-height:clamp(560px,86vh,820px);display:grid;place-items:center;overflow:hidden;border-top:1px solid var(--line);isolation:isolate}
+.ink{position:absolute;inset:-15%;z-index:-2;filter:blur(64px) saturate(1.3) brightness(.88);opacity:.9}
+.ink i{position:absolute;width:46vmax;height:46vmax;mix-blend-mode:screen;border-radius:42% 58% 63% 37%/45% 38% 62% 55%;
+  animation:drift var(--d) ease-in-out infinite alternate,morph calc(var(--d) * .6) ease-in-out infinite}
+.ink i:nth-child(1){background:var(--peach);left:8%;top:12%;--d:24s}
+.ink i:nth-child(2){background:var(--lav);right:6%;top:4%;--d:30s;animation-delay:-8s}
+.ink i:nth-child(3){background:var(--sky);left:30%;bottom:-6%;--d:27s;animation-delay:-14s}
+.ink i:nth-child(4){background:var(--mint);right:22%;bottom:10%;width:30vmax;height:30vmax;--d:21s;animation-delay:-5s;opacity:.8}
+@keyframes drift{0%{transform:translate(0,0) rotate(0) scale(1)}50%{transform:translate(9vw,-7vh) rotate(140deg) scale(1.15)}100%{transform:translate(-7vw,8vh) rotate(260deg) scale(.9)}}
+@keyframes morph{0%,100%{border-radius:42% 58% 63% 37%/45% 38% 62% 55%}50%{border-radius:63% 37% 41% 59%/58% 62% 38% 42%}}
+.ink.dim{z-index:-1;inset:-10%;opacity:.17;filter:blur(90px) saturate(1.2) brightness(.75)}
+.ink.dim i{width:38vmax;height:38vmax}
+.cta::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at center,rgba(11,11,12,.05),rgba(11,11,12,.45) 80%)}
+.cta::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.14;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.cta-in{text-align:center;width:min(720px,90vw);padding:60px 0}
+.cta-in h2{margin:0;font:500 clamp(36px,5vw,72px)/1 var(--sans);letter-spacing:-.045em;text-wrap:balance;color:#fff;text-shadow:0 4px 40px rgba(0,0,0,.35)}
+.cta-in .micro{display:block;margin-top:28px;color:rgba(255,255,255,.75)}
+.mail{display:inline-block;margin-top:8px;font:500 clamp(22px,2.8vw,34px)/1.2 var(--sans);letter-spacing:-.03em;text-decoration:none;color:#fff;border-bottom:1.5px solid rgba(255,255,255,.7);overflow-wrap:anywhere}
+.mail:hover{border-color:#fff}
+footer{border-top:1px solid var(--line);padding:28px 0 36px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:28px;width:auto;opacity:.9}
+.soc{display:flex;gap:22px;flex-wrap:wrap}
+.soc a{font:500 12px/1.4 var(--mono);text-transform:uppercase;color:var(--mute);text-decoration:none;padding:6px 0}
+.soc a:hover{color:var(--acc)}
+</style>
+<section class="cta" id="contact">
+  <div class="ink" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="cta-in">
+    <h2>Let's build something from the jump.</h2>
+    <span class="micro">For business queries</span>
+    <a class="mail" href="mailto:anshul@fromthejump.in">anshul@fromthejump.in</a>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <img src="assets/logo-icon.png" alt="From The Jump">
+    <div class="soc"><a href="https://www.instagram.com/fromthejump.in" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/company/fromthejump" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/fromthejump.in" target="_blank" rel="noopener">Facebook</a></div>
+    <div class="micro">© <span id="yr">2026</span> From The Jump. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
+<script>
+{
+/* ---- Releases: edit this list to add/remove tracks ----
+   t=title  a=artists  id=Spotify track id  c=cover image id
+   l=label from the ℗ line (e.g. "Sony Music India")  s=stream count as text (e.g. "12.4M")
+   Leave l or s empty ("") to hide it in the player. */
+const R=[
+ {t:"CBSC",a:"The Siege, Devoniàn",id:"08PHYM5cB7FytGe9W6uAsv",c:"ab67616d0000b273b87a10c0ddf22b89658d9a1a",l:"",s:""},
+ {t:"10 Peti",a:"The Siege, Devoniàn, Boyblanck",id:"5jpnyMqsmdZ2UbmG3Q77WW",c:"ab67616d0000b2734f17061a89e0fcae4e5f1522",l:"",s:""},
+ {t:"Ek Din",a:"The Siege, Devoniàn, Shreyas, Nanku",id:"1hlgWN4erCHPTVV7qhY6we",c:"ab67616d0000b2732ede16c1ceecc3583dc9f0d7",l:"",s:""},
+ {t:"5 Baje",a:"The Siege, Natiq, Shy Wry",id:"7eNU1pBQ7vRX5ueGVsUBk4",c:"ab67616d0000b27314c665ea5083e5b138630c04",l:"",s:""},
+ {t:"Mufarrah",a:"Shy Wry",id:"6xIhWMdxptK8TKAzvpojC7",c:"ab67616d0000b2735ce381d5e27300138f5e62a9",l:"",s:""},
+ {t:"Qaabu",a:"Natiq, Shy Wry, Tarun",id:"6pgtOc6xBB10WkqAAiaHO3",c:"ab67616d0000b27304622747e5c1d49a3a05aa73",l:"",s:""},
+ {t:"Naam Kya?",a:"Shy Wry, Vedang, gini",id:"16zs4XpIdEXT9niinXEZjC",c:"ab67616d0000b273430550bad5d2e25fb3c1011e",l:"",s:""},
+ {t:"Lamhey",a:"Anubha Bajaj",id:"5Z2GQ0eBKoatNYqbGayihP",c:"ab67616d0000b273d4115528421f86756c827429",l:"",s:""},
+ {t:"Savera",a:"Iqlipse Nova, Anubha Bajaj",id:"4XA2TXEycTQL3xhPV7L2kt",c:"ab67616d0000b2737b8021e7f03fbcb36b0e3bce",l:"",s:""},
+ {t:"Valentine",a:"Talwar, DFAQ",id:"0HTKrF9PgYeMhGj49lZuOg",c:"ab67616d0000b2731b31ae36281a9c268ec3d6e9",l:"",s:""},
+ {t:"Fan",a:"Talwar, Ankee",id:"4rlpSf6e5pQfDCr1khWlyw",c:"ab67616d0000b2738dd2e7b8a45760183c270225",l:"",s:""}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const hues=[18,200,330,45,260,160,0,290,30,220,120];
+const ph=i=>`<div class="ph" style="background:linear-gradient(135deg,hsl(${hues[i%11]} 45% 34%),hsl(${(hues[i%11]+40)%360} 40% 13%))">${esc(R[i].t)}</div>`;
+const art=i=>`<img src="https://i.scdn.co/image/${R[i].c}" alt="" data-i="${i}" draggable="false">`;
+const fan=document.getElementById('fan'),stage=document.getElementById('releases'),N=R.length,STEP=360/N;
+fan.innerHTML=R.map((r,i)=>`<button class="card" data-i="${i}" aria-label="Play ${esc(r.t)} by ${esc(r.a)}"><span class="face f">${art(i)}<span class="shade"></span><span class="tag">${esc(r.t)}<br><span style="opacity:.7">${esc(r.a)}</span></span></span><span class="face b">${art(i)}</span></button>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+document.addEventListener('error',e=>{const im=e.target;if(im.tagName==='IMG'&&im.dataset.i!=null){im.insertAdjacentHTML('afterend',ph(+im.dataset.i));im.remove()}},true);
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* ---- IST clock ---- */
+const clk=document.getElementById('clk'),fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
+const tick=()=>clk.textContent=fmt.format(new Date());tick();setInterval(tick,1000);
+
+/* ---- 3D fan on a diagonal axis; drag to spin ---- */
+const cards=[...fan.children],shades=cards.map(c=>c.querySelector('.shade')),pop=R.map(()=>0),AUTO=reduce?0:.09;
+let rot=-20,vel=AUTO,drag=null,hover=false,target=null,sel=-1;
+let S=200,selQ=0;const TZ=14*Math.PI/180,spot=document.getElementById('spot'),beam=document.getElementById('beam');
+function size(){const w=stage.clientWidth,h=stage.clientHeight;S=Math.max(110,Math.min(h*.42,w*(w<700?.42:.26),280));stage.style.setProperty('--s',S+'px')}
+size();addEventListener('resize',size);
+function frame(){
+  if(!drag){
+    if(target!=null){let d=((target-rot)%360+540)%360-180;rot+=d*.09;vel=0;if(Math.abs(d)<.05){rot=target;target=null}}
+    else{rot+=vel;vel+=((hover?0:sel>=0?AUTO*.5:AUTO)-vel)*.04}}
+  selQ+=((sel>=0?1:0)-selQ)*.08;
+  fan.style.transform=`scale(${1-.42*selQ}) rotateZ(14deg) rotateX(-10deg) rotateY(${rot}deg)`;
+  spot.style.opacity=beam.style.opacity=selQ.toFixed(3);
+  cards.forEach((c,i)=>{pop[i]+=((i===sel?1:0)-pop[i])*.1;const q=pop[i];
+    c.style.transform=`rotateY(${i*STEP}deg) translateX(10px)`;c.style.opacity=(1-q).toFixed(3);
+    const f=Math.cos((i*STEP+rot)*Math.PI/180);let o=.88*(1-Math.pow(Math.max(0,f),1.5));
+    o=i===sel?o*(1-q):Math.max(o,.86*selQ);shades[i].style.opacity=o.toFixed(3)});
+  requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+stage.addEventListener('pointerdown',e=>{if(e.button)return;drag={x:e.clientX,r:rot,moved:0,lx:e.clientX,lt:performance.now()};target=null;stage.classList.add('drag');stage.setPointerCapture(e.pointerId)});
+stage.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x;drag.moved=Math.max(drag.moved,Math.abs(dx));rot=drag.r+dx*.35;
+  const now=performance.now();vel=(e.clientX-drag.lx)*.35*Math.min(1,16/Math.max(1,now-drag.lt));drag.lx=e.clientX;drag.lt=now});
+stage.addEventListener('pointerup',e=>{if(!drag)return;const d=drag;drag=null;stage.classList.remove('drag');
+  if(d.moved<6){const hit=document.elementFromPoint(e.clientX,e.clientY);if(hit?.closest('.feat'))return;
+    const el=hit?.closest('.card');if(el)pick(+el.dataset.i);else reset()}});
+stage.addEventListener('pointercancel',()=>{drag=null;stage.classList.remove('drag')});
+stage.addEventListener('pointerover',e=>{hover=!!e.target.closest('.card')});stage.addEventListener('pointerleave',()=>hover=false);
+stage.addEventListener('keydown',e=>{const el=e.target.closest('.card');
+  if((e.key==='Enter'||e.key===' ')&&el){e.preventDefault();pick(+el.dataset.i)}
+  if(e.key==='ArrowLeft'){e.preventDefault();target=Math.round((rot+STEP)/STEP)*STEP}
+  if(e.key==='ArrowRight'){e.preventDefault();target=Math.round((rot-STEP)/STEP)*STEP}});
+
+/* ---- Now playing: Spotify iFrame API ---- */
+const np=document.getElementById('np'),feat=document.getElementById('feat');
+let ctrl=null,api=null,pending=null;
+function pick(i){
+  const r=R[i];sel=i;
+  feat.innerHTML=art(i);feat.classList.add('show');
+  cards.forEach((c,k)=>c.classList.toggle('on',k===i));
+  document.getElementById('npBg').innerHTML=art(i);
+  document.getElementById('npM').textContent=[r.l&&'℗ '+r.l,r.s&&r.s+' streams'].filter(Boolean).join(' · ');
+  np.classList.add('live');load('spotify:track:'+r.id)}
+function load(uri){
+  if(ctrl){ctrl.loadUri(uri);ctrl.play();return}
+  if(!api){pending=uri;return}
+  api.createController(document.getElementById('embed'),{uri,width:'100%',height:80,theme:'dark'},c=>{ctrl=c;
+    c.addListener('ready',()=>c.play());c.addListener('playback_update',e=>np.classList.toggle('playing',!e.data.isPaused))})}
+function reset(){if(sel<0)return;sel=-1;feat.classList.remove('show');cards.forEach(c=>c.classList.remove('on'));
+  np.classList.remove('live','playing');if(ctrl)ctrl.pause()}
+document.addEventListener('click',e=>{if(sel>=0&&!e.target.closest('#releases,.np'))reset()});
+window.onSpotifyIframeApiReady=a=>{api=a;if(pending){const u=pending;pending=null;load(u)}};
+setTimeout(()=>{if(!api)document.querySelector('.np-embed').innerHTML='<div class="np-note">The Spotify player couldn\'t load here.</div>'},8000);
+
+/* ---- stats count-up ---- */
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting||reduce)return;io.unobserve(en.target);
+  en.target.querySelectorAll('b[data-n]').forEach(b=>{const n=+b.dataset.n,t0=performance.now(),txt=b.firstChild;
+    const step=t=>{const k=Math.min(1,(t-t0)/1400);txt.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)})}),{threshold:.4});
+io.observe(document.getElementById('stats'));
+}
+</script>
+</body>
 </html>
