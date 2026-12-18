@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bad at math | a global pop collective by From The Jump</title>
+<meta name="description" content="1 vocalist. 1 producer. 1 composer. 1 songwriter. 4 strangers from 4 countries, one pop song. A global pop collective by From The Jump.">
+<meta property="og:title" content="bad at math — a global pop collective">
+<meta property="og:description" content="4 strangers from 4 countries. One pop song. You'll see everything, from the first call to release day.">
+<meta property="og:image" content="https://fromthejump.in/bad-at-math/favicon.png">
+<meta property="og:url" content="https://fromthejump.in/bad-at-math/">
+<meta name="theme-color" content="#0c0c0d">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c0d;
+    --ink:#f2f0ee;
+    --muted:#a19e9b;
+    --dim:#6d6a67;
+    --line:rgba(255,255,255,.09);
+    --peach:#eab69c;
+    --lilac:#c3b4f2;
+    --mint:#b9e3cf;
+    --sky:#a9cde8;
+    --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --serif:"Instrument Serif",Georgia,serif;
+    --mono:"JetBrains Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:300;
+    line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none}
+
+  /* ambient glows, same family as the main site */
+  .glow{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+  .glow::before,.glow::after{content:"";position:absolute;width:70vmax;height:70vmax;border-radius:50%;filter:blur(90px);opacity:.22}
+  .glow::before{background:radial-gradient(circle,#b98670 0%,transparent 60%);left:-30vmax;top:-25vmax}
+  .glow::after{background:radial-gradient(circle,#7a6aa8 0%,transparent 60%);right:-30vmax;bottom:-30vmax}
+
+  /* header */
+  header{
+    position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;
+    padding:28px clamp(20px,3vw,32px);
+  }
+  .ftj{display:flex;align-items:center;gap:12px}
+  .ftj img{width:36px;height:36px;display:block}
+  .back{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);transition:color .2s}
+  .ftj:hover .back{color:var(--ink)}
+  .clock{font-family:var(--mono);font-size:13px;letter-spacing:.06em;color:var(--ink)}
+  .clock span{color:var(--dim)}
+
+  main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:0 clamp(20px,5vw,32px)}
+
+  /* hero */
+  .hero{text-align:center;padding:clamp(48px,9vh,96px) 0 clamp(64px,10vh,110px)}
+  .mark{width:clamp(96px,16vw,136px);height:auto;display:block;margin:0 auto 36px;animation:spin 40s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion:reduce){.mark{animation:none}}
+  h1{font-family:var(--sans);font-weight:300;font-size:clamp(52px,10vw,104px);letter-spacing:-.035em;line-height:.95}
+  .tag{margin-top:18px;font-family:var(--serif);font-style:italic;font-size:clamp(22px,3vw,30px);color:var(--peach)}
+
+  /* sections */
+  section{border-top:1px solid var(--line);padding:clamp(48px,8vh,80px) 0}
+  .label{font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-bottom:22px}
+  .big{font-family:var(--sans);font-weight:300;font-size:clamp(34px,5.6vw,58px);letter-spacing:-.03em;line-height:1.04}
+  .big em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--peach)}
+  .small{margin-top:16px;font-family:var(--mono);font-size:13px;letter-spacing:.06em;color:var(--muted)}
+  .prose p{font-size:clamp(18px,2.1vw,21px);color:#d9d6d3;max-width:620px}
+  .prose p + p{margin-top:18px}
+  .prose .hi{font-size:clamp(22px,2.8vw,28px);color:var(--ink);font-weight:400}
+  .prose p.label{font-size:11.5px;color:var(--dim)}
+  .prose p.pick{font-size:13px;color:var(--muted)}
+  .ftjlink{border-bottom:1px solid rgba(255,255,255,.3);transition:border-color .2s}
+  .ftjlink:hover{border-color:var(--ink)}
+  .lilac{color:var(--lilac)} .peach{color:var(--peach)} .mint{color:var(--mint)} .sky{color:var(--sky)}
+
+  /* the four roles */
+  .roles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px}
+  .role{border:1px solid var(--line);border-radius:14px;padding:22px 16px 18px;background:rgba(255,255,255,.02)}
+  .role b{display:block;font-family:var(--serif);font-weight:400;font-size:40px;line-height:1;color:var(--ink)}
+  .role span{display:block;margin-top:10px;font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .role:nth-child(1) b{color:var(--peach)} .role:nth-child(2) b{color:var(--lilac)}
+  .role:nth-child(3) b{color:var(--mint)}  .role:nth-child(4) b{color:var(--sky)}
+  .equals{font-size:clamp(26px,3.4vw,36px);font-weight:300;letter-spacing:-.02em}
+  .equals em{font-family:var(--serif);font-style:italic;color:var(--peach)}
+  @media (max-width:620px){.roles{grid-template-columns:repeat(2,1fr)}}
+
+  /* math or magic */
+  .vs{display:flex;align-items:baseline;gap:.35em;flex-wrap:wrap;margin-top:26px;font-size:clamp(40px,7vw,72px);font-weight:300;letter-spacing:-.035em;line-height:1}
+  .vs .or{font-family:var(--serif);font-style:italic;font-size:.6em;color:var(--dim);letter-spacing:0}
+  .vs .math{color:var(--sky)} .vs .magic{font-family:var(--serif);font-style:italic;letter-spacing:-.01em;color:var(--lilac)}
+  .pick{margin-top:14px;font-family:var(--mono);font-size:13px;letter-spacing:.06em;color:var(--muted)}
+
+  /* cta */
+  .cta{text-align:center;padding:clamp(64px,11vh,120px) 0}
+  .cta .big{max-width:640px;margin:0 auto}
+  .btn{
+    display:inline-flex;align-items:center;gap:12px;margin-top:38px;padding:16px 28px;border-radius:999px;
+    border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);
+    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    font-family:var(--mono);font-size:14px;letter-spacing:.06em;color:var(--ink);
+    transition:background .25s,border-color .25s,transform .25s;
+  }
+  .btn:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);transform:translateY(-2px)}
+  .btn svg{width:18px;height:18px}
+  .handle{display:block;margin-top:14px;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+
+  footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:28px clamp(20px,3vw,32px);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  footer p{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--dim)}
+  footer a{color:var(--muted);transition:color .2s} footer a:hover{color:var(--ink)}
+
+  /* gentle reveal */
+  .r{opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s ease}
+  .r.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.r{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+
+<header>
+  <a class="ftj" href="/" aria-label="Back to From The Jump">
+    <img src="/assets/logo-icon.png" alt="">
+    <span class="back">← From The Jump</span>
+  </a>
+  <div class="clock" id="clock" aria-hidden="true"></div>
+</header>
+
+<main>
+  <div class="hero r">
+    <img class="mark" src="logo.png" alt="bad at math logo">
+    <h1>bad at math</h1>
+    <p class="tag">a global pop collective</p>
+  </div>
+
+  <section class="r">
+    <p class="big">f*ck it, we're starting <em>a band.</em></p>
+    <p class="small">with 4 strangers from 4 countries.</p>
+  </section>
+
+  <section class="prose r">
+    <p class="label">who's behind it</p>
+    <p class="hi">led by anshul, the founder of <a href="/" class="ftjlink">from the jump</a>. he's helped artists reach <span class="peach">100M+ streams</span>, sign with <span class="lilac">major labels</span>, land syncs with <span class="sky">netflix and apple</span>, and play <span class="mint">festivals across india</span>.</p>
+    <p>the music we love comes from all over the world.<br>the people we make it with should too.</p>
+  </section>
+
+  <section class="r">
+    <p class="label">the lineup</p>
+    <div class="roles">
+      <div class="role"><b>1</b><span>vocalist</span></div>
+      <div class="role"><b>1</b><span>producer</span></div>
+      <div class="role"><b>1</b><span>composer</span></div>
+      <div class="role"><b>1</b><span>songwriter</span></div>
+    </div>
+    <p class="equals">= <em>one pop song.</em></p>
+  </section>
+
+  <section class="prose r">
+    <p class="label">the experiment</p>
+    <p>we'll A&amp;R every song, and test what we've been learning about <span class="sky">melodic math</span> along the way.</p>
+    <p>some say it kills the magic.</p>
+    <div class="vs" aria-label="math or magic?">
+      <span class="math">math</span><span class="or">or</span><span class="magic">magic?</span>
+    </div>
+    <p class="pick">pick a side.</p>
+  </section>
+
+  <section class="prose r">
+    <p class="label">the journey</p>
+    <p class="hi">you'll see everything, from the <span class="peach">first call</span> to <span class="lilac">release day</span>.</p>
+    <p>we don't know if this works. that's the point.</p>
+  </section>
+
+  <section class="cta r">
+    <p class="big">for everyone whose taste is <em>bigger than their city.</em></p>
+    <a class="btn" href="https://www.instagram.com/badatmath.gg/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg>
+      follow along on instagram
+    </a>
+    <span class="handle">@badatmath.gg</span>
+  </section>
+</main>
+
+<footer>
+  <p>bad at math · a global pop collective by <a href="/">from the jump</a></p>
+  <p>© 2026 From The Jump</p>
+</footer>
+
+<script>
+  // IST clock, same as the main site header
+  (function(){
+    var el=document.getElementById('clock');
+    function tick(){
+      var t=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Kolkata',hour12:false});
+      el.innerHTML=t+' <span>IST</span>';
+    }
+    tick(); setInterval(tick,1000);
+  })();
+  // reveal on scroll
+  (function(){
+    var els=document.querySelectorAll('.r');
+    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.15});
+    els.forEach(function(e){io.observe(e)});
+  })();
+</script>
+</body>
+</html>
